@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1B2A,100:1F4E79&height=170&section=header&text=Selim%20Demirci&fontSize=44&fontColor=ffffff&fontAlignY=36&desc=Makine%20%C3%96%C4%9Frenmesi%20%C2%B7%20Backend&descSize=17&descAlignY=58" width="100%" alt="Selim Demirci" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1B2A,100:1F4E79&height=170&section=header&text=Ahmet%20Selim%20Demirci&fontSize=44&fontColor=ffffff&fontAlignY=36&desc=Makine%20%C3%96%C4%9Frenmesi%20%C2%B7%20Backend&descSize=17&descAlignY=58" width="100%" alt="Selim Demirci" />
 
 <a href="https://github.com/selimdmrc0">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1200&color=4A90D9&center=true&vCenter=true&width=560&lines=ML+modellerini+u%C3%A7tan+uca+%C3%BCr%C3%BCne+d%C3%B6n%C3%BC%C5%9Ft%C3%BCr%C3%BCyorum;XGBoost+%2B+SHAP+%2B+FastAPI+%2B+NestJS;Klinik+karar+destek+sistemi+geli%C5%9Ftiriyorum;%C5%9Eubat+2027+i%C3%A7in+uzun+d%C3%B6nem+staj+ar%C4%B1yorum" alt="Typing SVG" />
