@@ -16,21 +16,21 @@
 
 ---
 
-### 👋 Merhaba, ben Selim
+### Merhaba, ben Selim
 
 İnönü Üniversitesi'nde **Bilgisayar Mühendisliği 4. sınıf** öğrencisiyim. Makine öğrenmesi modellerini veri hazırlamadan API servisine kadar **uçtan uca** geliştirmeyi seviyorum. Bir modelin doğruluğu kadar, *neden* o kararı verdiğini açıklayabilmesine de önem veriyorum.
 
-- 🔭 Şu an **AKY-KDS** üzerinde çalışıyorum: laboratuvar sonuçlarından uzmanlık yönlendirmesi öneren, hekim onaylı bir klinik karar destek sistemi
-- 🏆 **OKUR** projemizle İnüfest Proje Yarışması'nda **3.** olduk
-- 🛰️ TUA Astra Hackathon'da kozmik veriler için sinyal temizleme hattı geliştirdim
-- 🌱 Şu sıralar model kalibrasyonu, açıklanabilir yapay zekâ ve backend mimarisi üzerine çalışıyorum
+- Şu an **AKY-KDS** üzerinde çalışıyorum: laboratuvar sonuçlarından uzmanlık yönlendirmesi öneren, hekim onaylı bir klinik karar destek sistemi
+- **OKUR** projemizle İnüfest Proje Yarışması'nda **3.** olduk
+- TUA Astra Hackathon'da kozmik veriler için sinyal temizleme hattı geliştirdim
+- Şu sıralar model kalibrasyonu, açıklanabilir yapay zekâ ve backend mimarisi üzerine çalışıyorum
 
 > [!NOTE]
 > **15 Şubat – 13 Haziran 2027** tarihleri arasında **tam zamanlı uzun dönem staj** arıyorum (okulun resmî programı, sigorta okul tarafından karşılanıyor). Ankara, İstanbul ve Malatya öncelikli; uzaktan veya hibrit çalışmaya da uygunum. **ML / veri bilimi** ve **backend** pozisyonlarıyla ilgileniyorum.
 
 ---
 
-### 🚀 Öne Çıkan Proje
+### Öne Çıkan Proje
 
 #### 🩺 [AKY-KDS – Akıllı Klinik Yönlendirme ve Karar Destek Sistemi](https://github.com/selimdmrc0/aky-kds)
 
