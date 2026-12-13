@@ -32,26 +32,21 @@
 
 ### 🚀 Öne Çıkan Proje
 
-<table>
-<tr>
-<td>
-
 #### 🩺 [AKY-KDS – Akıllı Klinik Yönlendirme ve Karar Destek Sistemi](https://github.com/selimdmrc0/aky-kds)
 
 Laboratuvar sonuçlarındaki anormal değerleri vurgulayan, **en olası 3 uzmanlık bölümünü** kalibre edilmiş güven skoru ve SHAP gerekçesiyle öneren, son kararı **hekim onayına** sunan sistem. Tek başıma geliştiriyorum.
 
-| Top-3 doğruluk | Makro AUROC | ECE (kalibrasyon) | Veri |
-|:---:|:---:|:---:|:---:|
-| **%91,8** | **0,785** | **0,031** | 13.743 hasta · 7 sınıf (NHANES) |
+| Top-3 doğruluk | Makro AUROC | ECE |
+|:---:|:---:|:---:|
+| **%91,8** | **0,785** | **0,031** |
+
+<sub>📊 NHANES 2013–2023 · 13.743 hasta · 7 uzmanlık sınıfı · ECE = kalibrasyon hatası (düşük daha iyi)</sub>
 
 ```mermaid
 flowchart LR
-    A[🧪 Tahlil sonuçları] --> B[FastAPI<br/>model servisi]
-    B --> C[XGBoost<br/>+ kalibrasyon]
-    C --> D[SHAP<br/>Türkçe gerekçe]
-    D --> E[NestJS + Prisma<br/>backend]
-    E --> F[👩‍⚕️ Hekim paneli]
-    F -->|onay| G[📩 Hasta bildirimi]
+    A[🧪 Tahlil] --> B[🤖 XGBoost + SHAP<br/>FastAPI]
+    B --> C[👩‍⚕️ Hekim<br/>paneli]
+    C -->|onay| D[📩 Hasta]
 ```
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
@@ -61,10 +56,6 @@ flowchart LR
 ![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-
-</td>
-</tr>
-</table>
 
 ### 🧩 Diğer Projeler
 
